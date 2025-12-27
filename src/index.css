@@ -1,0 +1,172 @@
+*{  
+    margin: 0px;
+    padding: 0%;
+
+}
+.main-parent{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.card{
+    height: 400px;
+    width: 300px;
+    background-color: white;
+    border: 1px solid black;
+    gap: 5px;
+    border-radius: 20px;
+    box-shadow: 1px 3px rgba(119, 117, 117, 0.924);
+}  
+.top{
+    display: flex;
+    padding: 5px;
+    margin: 5px;
+    align-items: center;
+    justify-content: space-between;
+}
+.top img{
+    height: 40px;
+    width: 40px;
+    border:1px solid black;
+    border-radius: 50%;
+}
+.save{
+    height: 20px;
+    text-align: center;
+    margin: 0%;
+    padding: 0;
+    width: 40px;
+    border:1px solid black;
+    border-radius:10px;
+}
+
+.amazon{
+margin: 60px 0px 0px 10px;
+padding: 5px 0 0 5px;
+}
+h1{
+    margin: 0 10px;
+}
+button{
+    height: 20px;
+    margin: 0px 5px 30px 5px;
+    gap: 5px;
+    border-radius: 5px;
+}
+.bottom{
+    display: flex;
+    justify-content: space-between;
+
+   margin: 60px 0px 0px 10px;
+   padding: 5px 0 0 5px;
+    
+}
+
+.apply{
+    background-color: black;
+    color: white;
+    font-size: 16px;
+    height: auto;
+    margin: 30px;
+}
+.navbtn{
+    border: none;
+    margin: 5px;
+    padding: 5px;
+
+    background-color: transparent;
+    color:rgba(244, 239, 239, 0.829);
+}
+.navouter{
+    display: flex;
+    padding: 10px;
+    width: 100vw;
+    justify-content: space-between;
+    background-color: rgba(10, 3, 27, 0.874);
+}
+.navinner{
+     width: 50%;
+    display: flex;
+    
+    align-items: center;     
+    justify-content: space-evenly;    
+}
+.profilepic{
+    height: 30px;
+    width: 30px;
+    align-self: center;
+    margin: 5px 5px;
+    object-fit: contain;
+    border-radius: 50%;
+    background-color: aliceblue;
+}
+.educard{
+    display: flex;
+    width: 180px;
+    border: 1px solid green ;
+    border-radius: 10px;
+    background-color: rgb(62, 62, 62);
+    padding: 5px;
+    margin: 5px;
+}
+.detail{
+    color: rgba(255, 255, 255, 0.733);
+    font-weight: 300;
+}
+.name{
+    font-weight: 700;
+    color: white;
+}
+.nameanddetail{
+    margin: 0 5px;
+    width: 110px;
+}
+.optionicon{
+    color: white;
+    align-self: center;
+}
+.searchbar{
+    width: 250px;
+    display: flex;
+    background-color: rgba(10, 3, 27, 0.874);
+    justify-content: space-between;
+    outline: black;
+    border-radius: 30px;
+    height: 30px;
+    border: 2px solid rgba(255, 255, 255, 0.954);
+}
+#searchbox{
+background-color: transparent;
+width: 180px;
+margin: 0 10px;
+font-size: medium;
+font-weight:550;
+outline: none;
+border: none;
+
+}
+.searchbtn{
+    height:100% ;
+    width: 50px;
+    margin: 0px;
+    font-weight:550;
+    border-radius: 30px;
+    background-color: aqua;
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+    
+}
+.footer{
+    height: 150px;
+    width: 100%;
+    background-color: rgba(10, 3, 27, 0.874);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+p{
+    text-align: center;
+}
